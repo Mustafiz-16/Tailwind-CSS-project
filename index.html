@@ -15,7 +15,6 @@
 
 <!doctype html>
 <html>
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,11 +27,12 @@
 </head>
 
 <body class="bg-white w-full min-h-screen">
+<!-- Navbar Section -->
     <nav class="w-full px-4 md:px-20 py-4">
         <div class="flex items-center justify-between flex-wrap md:flex-nowrap gap-4 md:gap-32">
             <div class="flex items-center gap-3 md:gap-4">
                 <img src="./Assets/logo.png" alt="Logo">
-                <h3 class="font-inter font-semibold text-xl md:text-2xl leading-[150%] text-[#111928]">Landwind</h3>
+                <h3 class="font-inter font-semibold text-xl md:text-2xl  text-[#111928]">Landwind</h3>
             </div>
             <div class="hidden md:flex items-center justify-between gap-8 flex-1">
                 <a class="font-inter font-medium text-base md:text-[16px] text-gray-900" href="#">Company</a>
@@ -51,6 +51,7 @@
         </div>
     </nav>
     <main>
+<!-- Hero Section -->
         <div class="hero-container flex justify-center m-0 p-0">
             <div class="hero-content flex items-center px-[80px] py-[64px] gap-[64px]">
                 <div
@@ -78,283 +79,371 @@
                 </div>
             </div>
         </div>
-
-        <div class="customer-logo mt-0 mb-[96px] ml-[80px] mr-[80px] flex justify-between items-center">
-            <img src="./Assets/Google.png" alt="Google">
-            <img src="./Assets/Microsoft.png" alt="Microsoft">
-            <img src="./Assets/Spotify.png" alt="Spotify">
-            <img src="./Assets/Mailchimp.png" alt="Mailchimp">
-            <img src="./Assets/Airbnb.png" alt="Airbnb">
-            <img src="./Assets/uber.png" alt="Uber">
+<!-- Customer Logo Section -->
+        <div class="customer-logos mb-[96px] ml-[80px] mr-[80px] mt-auto">
+            <div class="container">
+                <div class="logos flex items-center justify-between gap-[99px]">
+                    <img src="./Assets/Google.png" alt="Google">
+                    <img src="./Assets/Microsoft.png" alt="Microsoft">
+                    <img src="./Assets/Spotify.png" alt="Spotify">
+                    <img src="./Assets/Mailchimp.png" alt="Mailchimp">
+                    <img src="./Assets/Airbnb.png" alt="Airbnb">
+                    <img src="./Assets/uber.png" alt="Uber">
+                </div>
+            </div>
         </div>
-
-        <div class="features mt-[96px] mb-[96px] mr-[80px] ml-[80px] border-orange-500">
-            <div class="row1 gap-[64px]">
-                <div class="left-content">
-                    <div class="heading-desc">
-                        <h1 class="font-inter font-extrabold text-gray-900 text-[36px] align-middle ">Work with tools
-                            you already use</h1>
-                        <h3 class="font-inter font-normal text-gray-500 text-[20px]">Deliver great service experiences
+<!-- Features Section -->
+        <div class="features">
+            <div
+                class="row1 h-[454px] w-[1280px] mt-[96px] mb-[80px] mr-[80px] ml-[80px] gap-[64px] flex items-center justify-between">
+                <div class="left-content flex flex-col gap-[32px]">
+                    <div class="heading-desc w-[608px] h-[151px] gap-[16px] flex flex-col">
+                        <h1 class="font-inter font-extrabold text-gray-900 text-[36px]">
+                            Work with tools you already use
+                        </h1>
+                        <h3 class="Supporting-text font-inter font-normal text-gray-500 text-[20px] text-justify">
+                            Deliver great
+                            service experiences
                             fast - without the complexity of traditional ITSM solutions.Accelerate critical development
                             work, eliminate toil, and deploy changes with ease.</h3>
                     </div>
-                    <h1 class="h-[1px] w-[608px] text-gray-200"></h1>
-                    <div class="list-discription">
-                        <div class="feature1">
-                            <img src="./Assets/check-circle.png" alt="check-circle">
-                            <h3 class="font-inter font-medium text-[16px] text-gray-900">Continuous integration and
-                                deployment</h3>
+                    <hr class="w-[608px] border-t-1 border-gray-200">
+                    <div class="list-discription mt-[33px] mr[64px] mb-[25.5px] ml-[0px]">
+                        <div class="list pb-[24px] gap-[16px] ">
+                            <div class="feature1 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="check-circle">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Continuous integration and
+                                    deployment</h3>
+                            </div>
+                            <div class="feature2 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Development workflow</h3>
+                            </div>
+                            <div class="feature3 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Knowledge management</h3>
+                            </div>
+                            <div class="supporting-text font-inter font-normal text-[20px] text-gray-500 pt-[24px] ">
+                                Deliver great service experiences fast - without the complexity
+                                of
+                                traditional ITSM solutions.</div>
                         </div>
-                        <div class="feature2">
-                            <img src="./Assets/check-circle.png" alt="">
-                            <h3 class="font-inter font-medium text-[16px] text-gray-900">Development workflow</h3>
-                        </div>
-                        <div class="feature3">
-                            <img src="./Assets/check-circle.png" alt="">
-                            <h3 class="font-inter font-medium text-[16px] text-gray-900">Knowledge management</h3>
-                        </div>
-                        <div class="supporting-text">Deliver great service experiences fast - without the complexity of
-                            traditional ITSM solutions.</div>
                     </div>
                 </div>
-                <div>
-                    <img src="./Assets/Image.png" alt="">
-                </div>
+                <img class="w-[608px] h-[455px]" src="./Assets/Image.png" alt="">
             </div>
-            <div class="row2">
-                <img src="./Assets/Image (1).png" alt="">
-                <div class="list-discription">
-                    <div class="feature1">
-                        <img src="./Assets/check-circle.png" alt="check-circle">
-                        <h3 class="font-inter font-medium text-[16px] text-gray-900">Continuous integration and
-                            deployment</h3>
+            <div
+                class="row2 h-[454px] w-[1280px] gap-[64px] mt-[80px] mr[80px] mb-[96px] ml-[80px] flex items-center justify-between">
+                <img class="h-[434px] w-[598px]" src="./Assets/Image (1).png" alt="">
+                <div class="left-content flex flex-col gap-[32px]">
+                    <div class="heading-desc w-[608px] h-[151px] gap-[16px] flex flex-col">
+                        <h1 class="font-inter font-extrabold text-gray-900 text-[36px]">
+                            We invest in the world’s potential
+                        </h1>
+                        <h3 class="Supporting-text font-inter font-normal text-gray-500 text-[20px] text-justify">
+                            Deliver great
+                            service experiences
+                            fast - without the complexity of traditional ITSM solutions.Accelerate critical development
+                            work, eliminate toil, and deploy changes with ease.</h3>
                     </div>
-                    <div class="feature2">
-                        <img src="./Assets/check-circle.png" alt="">
-                        <h3 class="font-inter font-medium text-[16px] text-gray-900">Development workflow</h3>
-                    </div>
-                    <div class="feature3">
-                        <img src="./Assets/check-circle.png" alt="">
-                        <h3 class="font-inter font-medium text-[16px] text-gray-900">Knowledge management</h3>
-                    </div>
-                    <div class="supporting-text">Deliver great service experiences fast - without the complexity of
-                        traditional ITSM solutions.</div>
-                </div>
-            </div>
-        </div>
-        <div class="social-proof">
-            <div class="left-content">
-                <div class="text">
-                    <h4>Trusted Worldwide</h1>
-                </div>
-                <div class="Heading-description">
-                    <h1>Trusted by over 600 million users and 10,000 teams</h1>
-                    <h3>Our rigorous security and compliance standards are at the heart of all we do. We work tirelessly
-                        to protect you and your customers.</h3>
-                </div>
-                <div class="bottom">
-                    <div class="first">
-                        <h4>Explore Legality Guide</h4>
-                        <img src="./Assets/arrow-right.png" alt="">
-                    </div>
-                    <div class="second">
-                        <h4>Visit the Trust Center</h4>
-                        <img src="./Assets/arrow-right.png" alt="">
-                    </div>
-                </div>
-            </div>
-            <div class="stats">
-                <div class="row1">
-                    <div class="stat1">
-                        <img src="./Assets/server.png" alt="">
-                        <div class="content">
-                            <H1 class="Title">99.99% uptime</H1>
-                            <h4 class="description">for Flowbite, with zero maintenance downtime</h4>
-                        </div>
-                    </div>
-                    <div class="stat2">
-                        <img src="./Assets/users.png" alt="">
-                        <div class="content">
-                            <h1 class="Title">600M+ Users</h1>
-                            <h4 class="description">trusted by over 600 milion users around the world</h4>
+                    <hr class="w-[608px] border-t-1 border-gray-200">
+                    <div class="list-discription mt-[33px] mr[64px] mb-[25.5px] ml-[0px]">
+                        <div class="list pb-[24px] gap-[16px] ">
+                            <div class="feature1 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="check-circle">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Continuous integration and
+                                    deployment</h3>
+                            </div>
+                            <div class="feature2 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Development workflow</h3>
+                            </div>
+                            <div class="feature3 flex gap-2">
+                                <img src="./Assets/check-circle.png" alt="">
+                                <h3 class="font-inter font-medium text-[16px] text-gray-900">Knowledge management</h3>
+                            </div>
+                            <div class="supporting-text font-inter font-normal text-[20px] text-gray-500 pt-[24px] ">
+                                Deliver great service experiences fast - without the complexity
+                                of
+                                traditional ITSM solutions.</div>
                         </div>
                     </div>
                 </div>
-                <div class="row2">
-                    <div class="stat1">
-                        <img src="./Assets/shopping-cart.png" alt="">
-                        <div class="content">
-                            <H1 class="Title">Millions</H1>
-                            <h4 class="description">of transactions per day</h4>
-                        </div>
-                    </div>
-                    <div class="stat2">
-                        <img src="./Assets/globe.png" alt="">
-                        <div class="content">
-                            <h1 class="Title">100+ countries</h1>
-                            <h4 class="description">have used Flowbite to create functional websites</h4>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
 
-        <div class="Testimonials">
-            <img src="./Assets/icon.png" alt="">
-            <div class="content">
-                <h2 class="Text">"Flowbite is just awesome. It contains tons of predesigned components and pages
-                    starting from login screen to complex dashboard. Perfect choice for your next SaaS application."
-                </h2>
             </div>
-            <div class="customer">
-                <img src="./Assets/Avatar.png" alt="Avatar">
-                <div class="name-position">
-                    <h1 class="title">Micheal Gough</h1>
-                    <h1 class="title">/</h1>
-                    <h1 class="title">CEO at Google</h1>
+        </div>
+<!-- social proof Section -->
+        <div class="social-proof">
+            <div
+                class="container h-[332px] w-[1280px] mt-[96px] mr-[80px] mb-[96px] ml-[80px] gap-[96px] flex items-center justify-between">
+                <div class="left-content pt-[20px] pb-[20px] gap-[24px]">
+                    <div class="text">
+                        <h4 class="font-inter font-medium text-[18px] text-purple-600">Trusted Worldwide</h1>
+                    </div>
+                    <div class="Heading-description flex flex-col h-[166px] w-[640px] gap-[16px]">
+                        <h1 class="font-inter font-extrabold text-[36px] flex items-center">Trusted by over 600 million
+                            users and 10,000 teams</h1>
+                        <h3 class="font-inter font-light text-[20px] text-gray-500 gap-[24px]">Our rigorous security and
+                            compliance standards are at the heart of all we do. We work
+                            tirelessly
+                            to protect you and your customers.</h3>
+                    </div>
+
+                    <div class="bottom h-[72px] w-[640px] gap-[24px] flex flex-col">
+                        <hr class="w-[608px] border-t-1 border-gray-200">
+                        <div class="first h-[16px] w-[640px] gap-[8px] flex">
+                            <h4 class="font-inter font-medium text-[16px] text-purple-600 w-[171px] h-[16px]">Explore
+                                Legality Guide</h4>
+                            <img class="h-[16px] w-[16px]" src="./Assets/arrow-right.png" alt="">
+                        </div>
+                        <div class="second  h-[16px] w-[640px] gap-[8px] flex">
+                            <h4 class="font-inter font-medium text-[16px] text-purple-600 w-[171px] h-[16px]">Visit the
+                                Trust Center</h4>
+                            <img class="h-[16px] w-[16px]" src="./Assets/arrow-right.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="stats h-[544px] w-[332px] gap-[32px] flex items-center justify-center flex-col">
+                    <div class="row1 h-[150px] w-[544px] gap-[32px] flex">
+                        <div class="stat1 h-[150px] w-[256px] gap-[16px]">
+                            <img class="h-[48px] w-[48px] gap-[16px]" src="./Assets/server.png" alt="">
+                            <div class="content h-[86px] w-[256px] gap-[8px]">
+                                <H1 class="Title font-inter font-bold text-[24px] text-gray-900 w-[256px] h-[30px]">
+                                    99.99% uptime</H1>
+                                <h4
+                                    class="description font-inter font-light text-[16px] text-gray-500 h-[48px] w-[256px]">
+                                    for Flowbite, with zero maintenance downtime</h4>
+                            </div>
+                        </div>
+                        <div class="stat2 h-[150px] w-[256px] gap-[16px]">
+                            <img class="h-[48px] w-[48px] gap-[16px]" src="./Assets/users.png" alt="">
+                            <div class="content h-[86px] w-[256px] gap-[8px]">
+                                <h1 class="Title font-inter font-bold text-[24px] text-gray-900 w-[256px] h-[30px]">
+                                    600M+ Users</h1>
+                                <h4
+                                    class="description font-inter font-light text-[16px] text-gray-500 h-[48px] w-[256px]">
+                                    trusted by over 600 milion users around the world</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row2 h-[150px] w-[544px] gap-[32px] flex">
+                        <div class="stat1 h-[126px] w-[256px] gap-[16px]">
+                            <img class="h-[48px] w-[48px] gap-[16px]" src="./Assets/shopping-cart.png" alt="">
+                            <div class="content h-[62px] w-[256px] gap-[8px]">
+                                <h1 class="Title font-inter font-bold text-[24px] text-gray-900 w-[256px] h-[30px]">
+                                    Millions</h1>
+                                <h4
+                                    class="description font-inter font-light text-[16px] text-gray-500 h-[24px] w-[256px]">
+                                    of transactions per day</h4>
+                            </div>
+                        </div>
+                        <div class="stat2 h-[150px] w-[256px] gap-[16px]">
+                            <img class="h-[48px] w-[48px] gap-[16px]" src="./Assets/globe.png" alt="">
+                            <div class="content h-[86px] w-[256px] gap-[8px]">
+                                <h1 class="Title font-inter font-bold text-[24px] text-gray-900 w-[256px] h-[30px]">100+
+                                    countries</h1>
+                                <h4
+                                    class="description font-inter font-light text-[16px] text-gray-500 h-[48px] w-[256px]">
+                                    have used Flowbite to create functional websites</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+<!-- Testimonial -->
+        <div class="Testimonials flex items-center justify-center w-full h-[426px] mt-[96px] mb-[96px] px-[80px]">
+            <div class="container flex flex-col items-center justify-center h-[234px] w-[1280px] gap-[64px]">
+                <div
+                    class="testimonial flex flex-col items-center justify-center w-[1216px] h-[234px] gap-[24px] px-[32px]">
+                    <img class="h-[45px] w-[48px]" src="./Assets/icon.png" alt="">
+                    <div class="content flex items-center justify-center h-[117px] w-[1216px] gap-[16px]">
+                        <h2 class="Text font-inter font-semibold text-[24px] text-center text-gray-900">
+                            "Flowbite is just awesome. It contains tons of predesigned components and pages
+                            starting from login screen to complex dashboard. Perfect choice for your next SaaS
+                            application."
+                        </h2>
+                    </div>
+                    <div class="customer flex items-center gap-[14px]">
+                        <img src="./Assets/Avatar.png" alt="Avatar">
+                        <div class="name-position flex items-center gap-[14px]">
+                            <h1 class="title">Micheal Gough</h1>
+                            <h1 class="title">/</h1>
+                            <h1 class="title">CEO at Google</h1>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div class="pricing">
-            <div class="container">
-                <div class="container">
-                    <div class="heading-desc">
-                        <h1 class="Heading">Pay as you grow</h1>
-                        <h4 class="supportive text">Here at flowbite we focus on markets where technology, innovation,
-                            and capital can unlock long-term value and drive economic growth.</h4>
-                    </div>
-                    <div class="pricing-cards">
-                        <div class="pricing-plan1">
-                            <div class="content">
-                                <div class="pricing-card-header">
-                                    <h1>Starter</h1>
-                                    <h3>Great for personal use and for your side projects.</h3>
-                                </div>
-                                <div class="price">
-                                    <h1>$49</h1>
-                                    <h3>/month</h3>
-                                </div>
-                                <div class="list">
-                                    <div class="item1">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Individual configuration</h3>
-                                    </div>
-                                    <div class="item2">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>No setup, monthly, or hidden fees</h3>
-                                    </div>
-                                    <div class="item3">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Team size: 1 developer</h3>
-                                    </div>
-                                    <div class="item4">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Premium support: 6 months</h3>
-                                    </div>
-                                    <div class="item5">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Free updates: 6 months</h3>
-                                    </div>
-                                </div>
-                                <button>Get started</button>
+            <div class="container flex flex-col items-center">
+                <div class="heading-desc text-center mb-[48px]">
+                    <h1 class="Heading font-inter font-bold text-3xl text-gray-900">Pay as you grow</h1>
+                    <h4 class="supportive-text font-inter text-gray-600 mt-2 max-w-2xl mx-auto">
+                        Here at flowbite we focus on markets where technology, innovation, and capital can unlock
+                        long-term value and drive economic growth.
+                    </h4>
+                </div>
+                <div class="pricing-cards w-[1280px] h-[559px] flex gap-[40px] justify-center">
+<!-- First Card -->
+                    <div
+                        class="pricing-plan1 w-[400px] h-[559px] bg-white rounded-[8px] border border-gray-200 p-[32px]">
+                        <div class="content w-[336px] h-[495px] flex flex-col gap-[32px] mx-auto">
+
+                            <div class="pricing-card-header w-[336px] h-[106px] flex flex-col gap-[16px] text-center">
+                                <h1 class="font-inter font-bold text-2xl text-gray-900">Starter</h1>
+                                <h3 class="font-inter text-gray-600">Great for personal use and for your side projects.
+                                </h3>
                             </div>
-                        </div>
-                        <div class="pricing-plan2">
-                            <div class="content">
-                                <div class="pricing-card-header">
-                                    <h1>Company</h1>
-                                    <h3>Best for large scale uses and extended redistribution rights.</h3>
-                                </div>
-                                <div class="price">
-                                    <h1>$99</h1>
-                                    <h3>/month</h3>
-                                </div>
-                                <div class="list">
-                                    <div class="item1">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Individual configuration</h3>
-                                    </div>
-                                    <div class="item2">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>No setup, monthly, or hidden fees</h3>
-                                    </div>
-                                    <div class="item3">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Team size: 10 developer</h3>
-                                    </div>
-                                    <div class="item4">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Premium support: 24 months</h3>
-                                    </div>
-                                    <div class="item5">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Free updates: 24 months</h3>
-                                    </div>
-                                </div>
-                                <button>Get started</button>
+
+
+                            <div class="price w-[170px] h-[48px] flex flex-col gap-[10px] text-center mx-auto">
+                                <h1 class="font-inter font-bold text-3xl text-gray-900">$49</h1>
+                                <h3 class="font-inter text-gray-600">/month</h3>
                             </div>
-                        </div>
-                        <div class="pricing-plan3">
-                            <div class="content">
-                                <div class="pricing-card-header">
-                                    <h1>Enterprise</h1>
-                                    <h3>Best for large scale uses and extended redistribution rights.</h3>
+
+                            <div class="list flex flex-col gap-3">
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Individual configuration</h3>
                                 </div>
-                                <div class="price">
-                                    <h1>$499</h1>
-                                    <h3>/month</h3>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">No setup, monthly, or hidden fees</h3>
                                 </div>
-                                <div class="list">
-                                    <div class="item1">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Individual configuration</h3>
-                                    </div>
-                                    <div class="item2">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>No setup, monthly, or hidden fees</h3>
-                                    </div>
-                                    <div class="item3">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Team size: 100+ developer</h3>
-                                    </div>
-                                    <div class="item4">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Premium support: 36 months</h3>
-                                    </div>
-                                    <div class="item5">
-                                        <img src="./Assets/check-circle.png" alt="check">
-                                        <h3>Free updates: 36 months</h3>
-                                    </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Team size: 1 developer</h3>
                                 </div>
-                                <button>Get started</button>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Premium support: 6 months</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Free updates: 6 months</h3>
+                                </div>
                             </div>
+                            <button
+                                class="mt-4 w-full bg-purple-600 text-white font-inter font-medium py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                                Get started
+                            </button>
                         </div>
                     </div>
+<!-- Second Card -->
+                    <div
+                        class="pricing-plan2 w-[400px] h-[559px] bg-white rounded-[8px] border border-gray-200 p-[32px]">
+                        <div class="content w-[336px] h-[495px] flex flex-col gap-[32px] mx-auto">
+                            <div class="pricing-card-header w-[336px] h-[106px] flex flex-col gap-[16px] text-center">
+                                <h1 class="font-inter font-bold text-2xl text-gray-900">Company</h1>
+                                <h3 class="font-inter text-gray-600">Best for large scale uses and extended
+                                    redistribution rights.</h3>
+                            </div>
+                            <div class="price w-[170px] h-[48px] flex flex-col gap-[10px] text-center mx-auto">
+                                <h1 class="font-inter font-bold text-3xl text-gray-900">$99</h1>
+                                <h3 class="font-inter text-gray-600">/month</h3>
+                            </div>
+                            <div class="list flex flex-col gap-3">
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Individual configuration</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">No setup, monthly, or hidden fees</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Team size: 10 developer</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Premium support: 24 months</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Free updates: 24 months</h3>
+                                </div>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-purple-600 text-white font-inter font-medium py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                                Get started
+                            </button>
+                        </div>
+                    </div>
+<!-- Third Card -->
+                    <div
+                        class="pricing-plan3 w-[400px] h-[559px] bg-white rounded-[8px] border border-gray-200 p-[32px]">
+                        <div class="content w-[336px] h-[495px] flex flex-col gap-[32px] mx-auto">
+                            <div class="pricing-card-header w-[336px] h-[106px] flex flex-col gap-[16px] text-center">
+                                <h1 class="font-inter font-bold text-2xl text-gray-900">Enterprise</h1>
+                                <h3 class="font-inter text-gray-600">Best for large scale uses and extended
+                                    redistribution rights.</h3>
+                            </div>
+                            <div class="price w-[170px] h-[48px] flex flex-col gap-[10px] text-center mx-auto">
+                                <h1 class="font-inter font-bold text-3xl text-gray-900">$499</h1>
+                                <h3 class="font-inter text-gray-600">/month</h3>
+                            </div>
+                            <div class="list flex flex-col gap-3">
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Individual configuration</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">No setup, monthly, or hidden fees</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Team size: 100+ developer</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Premium support: 36 months</h3>
+                                </div>
+                                <div class="item flex items-center gap-2">
+                                    <img src="./Assets/check-circle.png" alt="check" class="w-5 h-5">
+                                    <h3 class="font-inter text-gray-700">Free updates: 36 months</h3>
+                                </div>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-purple-600 text-white font-inter font-medium py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                                Get started
+                            </button>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </div>
-
+        <!-- CTA Section -->
         <div class="cta">
-            <div class="container">
-                <div class="content">
-                    <h1 class="Heading">Start your free trial today</h1>
-                    <h3 class="supporting-text">Try Flowbite Platform for 30 days. No credit card required.</h3>
-                    <BUtton class="bg-purple-600">Free trial for 30 days</BUtton>
-                </div>
+            <div
+                class="container h-[171px] flex flex-col items-center justify-center text-center mt-[96px] mb-[96px] mx-[80px]">
+                <h1 class="Heading font-inter font-extrabold text-[32px] text-gray-900">
+                    Start your free trial today
+                </h1>
+                <h3 class="supporting-text font-inter font-normal text-[20px] text-gray-500 mt-2">
+                    Try Flowbite Platform for 30 days. No credit card required.
+                </h3>
+                <button class="mt-4 bg-purple-600 font-inter font-medium text-[16px] text-white px-6 py-3 rounded-lg">
+                    Free trial for 30 days
+                </button>
             </div>
         </div>
     </main>
-
+    <!-- Footer Section -->
     <footer>
-        <div class="container">
-            <div class="logo-sociallink">
-                <div class="logo">
+        <div class="container gap-[64px] flex flex-col items-center justify-center text-center">
+            <div class="logo-sociallink  gap-[20px] flex flex-col items-center justify-center">
+                <div class="logo flex items-center gap-3">
                     <img src="./Assets/logo.png" alt="Logo">
-                    <h1>Landwind</h1>
+                    <h1 class="font-inter font-semibold text-xl text-[#111928]">Landwind</h1>
                 </div>
-                <h4>© 2022 Flowbite, Inc. All rights reserved.</h4>
-                <div class="social-links">
+                <h4>&copy; 2022 Flowbite, Inc. All rights reserved.</h4>
+                <div class="social-links flex items-center justify-center gap-[24px]">
                     <i class="fa-brands fa-github"></i>
                     <i class="fa-brands fa-twitter"></i>
                     <i class="fa-brands fa-dribbble"></i>
@@ -362,7 +451,6 @@
                 </div>
             </div>
         </div>
-
     </footer>
 </body>
 </html>
